@@ -1,0 +1,25 @@
+# Unity가 자동으로 다시 만드는 폴더
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# 코드 편집기가 자동으로 만드는 파일
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# 로컬 백업
+/Backups/
+
+# 재배포가 금지된 캐릭터 모델 (Usage_Rules_사용규칙.txt 참고)
+/Assets/SnowMap/Characters/Evernight/
+/Assets/SnowMap/Characters/Evernight.meta
