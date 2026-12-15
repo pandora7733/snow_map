@@ -42,6 +42,12 @@ namespace SnowMap
 
         void Awake()
         {
+            // 캐릭터 모델 파일이 없는 프로젝트에서는 움직일 뼈대가 없습니다.
+            if (center == null)
+            {
+                enabled = false;
+                return;
+            }
             centerRest = center.localPosition;
             leftRest = Measure(left);
             rightRest = Measure(right);
