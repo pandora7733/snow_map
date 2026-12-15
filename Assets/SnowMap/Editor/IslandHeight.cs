@@ -58,6 +58,7 @@ namespace SnowMap.EditorTools
     }
 
     /// <summary>거점을 지을 평평한 땅. 좌표는 맵의 (X, Z)입니다.</summary>
+    [Serializable]
     public struct SiteData
     {
         public float2 center;

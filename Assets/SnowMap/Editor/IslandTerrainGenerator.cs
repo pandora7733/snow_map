@@ -61,6 +61,11 @@ namespace SnowMap.EditorTools
                     BuildTile(root.transform, x, z, job, roads, snow);
                 }
 
+                MapLayout layout = MapLayout.Save(job.sites.ToArray(), roads, job.craters.ToArray());
+                // 표면을 칠한 적이 있으면 새 지형에 맞춰 다시 칠합니다.
+                if (SurfacePainter.IsPainted())
+                    SurfacePainter.Paint(layout);
+
                 BuildSea();
                 BuildMarkers(job.sites, roads);
                 Terrain.SetConnectivityDirty();
@@ -77,6 +82,29 @@ namespace SnowMap.EditorTools
 
             Debug.Log($"섬 지형 생성 완료: 타일 {TilesX * TilesZ}개, 씬 {ScenePath}");
             return true;
+        }
+
+        /// <summary>지형은 그대로 두고 거점, 산길, 구덩이의 위치만 다시 계산해 저장합니다.</summary>
+        public static MapLayout RebuildLayout(IslandSettings settings)
+        {
+            IslandHeightJob job = CreateJob(settings);
+            try
+            {
+                List<float3[]> roads = PlanSitesAndRoads(ref job);
+                return MapLayout.Save(job.sites.ToArray(), roads, job.craters.ToArray());
+            }
+            finally
+            {
+                job.Dispose();
+            }
+        }
+
+        /// <summary>현재 씬의 지형 타일. 없으면 null</summary>
+        public static Terrain FindTile(int x, int z)
+        {
+            GameObject root = FindRoot(TerrainRootName);
+            Transform tile = root != null ? root.transform.Find($"Terrain_{x}_{z}") : null;
+            return tile != null ? tile.GetComponent<Terrain>() : null;
         }
 
         static void BuildTile(Transform root, int x, int z, IslandHeightJob job,
@@ -128,7 +156,7 @@ namespace SnowMap.EditorTools
             terrain.drawInstanced = true;
             terrain.heightmapPixelError = 5f;
             terrain.basemapDistance = 1500f;
-            if (GraphicsSettings.currentRenderPipeline != null)
+            if (terrain.materialTemplate == null && GraphicsSettings.currentRenderPipeline != null)
                 terrain.materialTemplate = GraphicsSettings.currentRenderPipeline.defaultTerrainMaterial;
         }
 
