@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 36bbcf5a4c59a724fa29c258c79dfc2e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Scenes/Factory/Source/Planet.mat
+  uploadId: 629664

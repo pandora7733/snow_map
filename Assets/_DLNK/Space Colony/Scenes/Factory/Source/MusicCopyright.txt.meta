@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: efc56dc3efb40cf4c8a5f351f6ba04a1
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Scenes/Factory/Source/MusicCopyright.txt
+  uploadId: 629664

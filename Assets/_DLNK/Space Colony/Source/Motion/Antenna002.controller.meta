@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 332d9f7f7239be646a0f0a6e5a695ecf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Source/Motion/Antenna002.controller
+  uploadId: 629664

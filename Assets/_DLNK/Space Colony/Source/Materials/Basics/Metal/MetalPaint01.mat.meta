@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 246310814b81fdf45859f074a9adba2a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Source/Materials/Basics/Metal/MetalPaint01.mat
+  uploadId: 629664

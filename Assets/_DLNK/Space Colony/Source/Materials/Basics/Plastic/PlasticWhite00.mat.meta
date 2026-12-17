@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c7b392b931ca698429bb0a6e12ee51c3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Source/Materials/Basics/Plastic/PlasticWhite00.mat
+  uploadId: 629664

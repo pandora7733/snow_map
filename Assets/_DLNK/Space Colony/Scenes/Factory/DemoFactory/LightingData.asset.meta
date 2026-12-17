@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f2d02403e388bb747aa7cf89c3074407
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Scenes/Factory/DemoFactory/LightingData.asset
+  uploadId: 629664

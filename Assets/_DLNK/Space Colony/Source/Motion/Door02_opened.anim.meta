@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8d56804cd65617a4fb3c2b68a314c1fa
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Source/Motion/Door02_opened.anim
+  uploadId: 629664

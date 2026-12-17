@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9b49e138fcbe32249859fd921e3b611f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Source/Motion/SleepChamber00_opened.anim
+  uploadId: 629664

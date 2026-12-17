@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 767b483f37d0e844ea8c3659e33c81b0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Scenes/Colony/Space Colony_Profiles/CamFxs
+    Profile.asset
+  uploadId: 629664

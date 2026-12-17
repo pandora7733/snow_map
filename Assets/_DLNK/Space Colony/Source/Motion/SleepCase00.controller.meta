@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 77ea46caf22772147860aa71f87ce775
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145126
+  packageName: SciFi Space Colony
+  packageVersion: 1.2
+  assetPath: Assets/_DLNK/Space Colony/Source/Motion/SleepCase00.controller
+  uploadId: 629664
