@@ -2,11 +2,11 @@ fileFormatVersion: 2
 guid: 8b66652d22e2edd4cbfd2d35a2ed78ba
 AssetOrigin:
   serializedVersion: 1
-  productId: 345454
-  packageName: CombatGirls_SwordCharacterPack
+  productId: 355960
+  packageName: CombatGirls_SwordShieldCharacterPack
   packageVersion: 1.3.1
   assetPath: Assets/CombatGirlsCharacterPack/UI_&_environmental/UI_Resource/UI_Tex/UI_function_W_02.png
-  uploadId: 1088270
+  uploadId: 974178
 TextureImporter:
   internalIDToNameTable:
   - first:

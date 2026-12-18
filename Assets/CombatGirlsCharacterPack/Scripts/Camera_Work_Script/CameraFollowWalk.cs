@@ -10,7 +10,7 @@ namespace CombatGirlsCharacterPack
         private Transform _parent;
         private Vector3 initialLocalPosition;
 
-        [Header("ì¹´ë©”ë¼ê°€ ìºë¦­í„° ë”°ë¼ íšŒì „í•˜ê¸°")]
+        [Header("Ä«¸Ş¶ó°¡ Ä³¸¯ÅÍ µû¶ó È¸ÀüÇÏ±â")]
         public bool isRotate = false;
         protected override void Start()
         {
@@ -32,41 +32,39 @@ namespace CombatGirlsCharacterPack
         }
         protected override void myCameraWalk()
         {
-            // WASDë¡œ ì¹´ë©”ë¼ ì´ë™
-            Vector2 moveAxes = GetMoveAxes();
-            float horizontal = moveAxes.x * moveSpeed * Time.deltaTime;
-            float vertical = moveAxes.y * moveSpeed * Time.deltaTime;
+            // WASD·Î Ä«¸Ş¶ó ÀÌµ¿
+            float horizontal = Input.GetAxis("Horizontal") * moveSpeed * Time.deltaTime;
+            float vertical = Input.GetAxis("Vertical") * moveSpeed * Time.deltaTime;
             Vector3 prePos = transform.position;
             transform.Translate(horizontal, 0, vertical, Space.Self);
             initialLocalPosition += transform.position - prePos;
             //
-            if (IsDownKeyHeld())
+            if (Input.GetKey(KeyCode.Q))
             {
                 prePos = transform.position;
                 transform.Translate(0, -moveSpeed * Time.deltaTime, 0, Space.Self);
                 initialLocalPosition += transform.position - prePos;
             }
-            if (IsUpKeyHeld())
+            if (Input.GetKey(KeyCode.E))
             {
                 prePos = transform.position;
                 transform.Translate(0, moveSpeed * Time.deltaTime, 0, Space.Self);
                 initialLocalPosition += transform.position - prePos;
             }
-            // ë§ˆìš°ìŠ¤ íœ ë¡œ í™•ëŒ€/ì¶•ì†Œ
+            // ¸¶¿ì½º ÈÙ·Î È®´ë/Ãà¼Ò
             float fov = GetComponent<Camera>().fieldOfView;
-            fov -= GetScrollDelta() * zoomSpeed;
+            fov -= Input.GetAxis("Mouse ScrollWheel") * zoomSpeed;
             fov = Mathf.Clamp(fov, minFov, maxFov);
             GetComponent<Camera>().fieldOfView = fov;
 
-            // ì˜¤ë¥¸ìª½ ë§ˆìš°ìŠ¤ë¡œ ë§ˆìš°ìŠ¤ ì»¤ì„œ í‘œì‹œ/ìˆ¨ê¸°ê¸°
+            // ¿À¸¥ÂÊ ¸¶¿ì½º·Î ¸¶¿ì½º Ä¿¼­ Ç¥½Ã/¼û±â±â
             VisibleMouse();
 
             // 
             if (!isCursorVisible)
             {
-                Vector2 lookDelta = GetMouseLookDelta();
-                float mouseX = lookDelta.x * rotateSpeed * Time.deltaTime;
-                float mouseY = lookDelta.y * rotateSpeed * Time.deltaTime;
+                float mouseX = Input.GetAxis("Mouse X") * rotateSpeed * Time.deltaTime;
+                float mouseY = Input.GetAxis("Mouse Y") * rotateSpeed * Time.deltaTime;
 
                 transform.eulerAngles = new Vector3(transform.eulerAngles.x - mouseY, transform.eulerAngles.y + mouseX, 0);
                 _initialRotation = transform.rotation;
