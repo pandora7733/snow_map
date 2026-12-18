@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4c57a42f315f467488f69755e6a7d42c
+timeCreated: 1550109796
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 345454
+  packageName: CombatGirls_SwordCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/Unity Chan Toon Shader - SDF - Builtin/Shader/README.txt
+  uploadId: 1088270

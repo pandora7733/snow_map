@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: f4aad2f3d89a42f9a4ec9da62aa829bf
+timeCreated: 1780012800
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 345454
+  packageName: CombatGirls_SwordCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/Unity Chan Toon Shader - SDF - Builtin/Shader/Toon_DoubleShadeWithFeather-SDF.shader
+  uploadId: 1088270
