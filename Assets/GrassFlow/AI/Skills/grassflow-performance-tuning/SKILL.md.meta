@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: de00e968883f3064585348cad0a0079b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 219758
+  packageName: GrassFlow 2
+  packageVersion: 2.85
+  assetPath: Assets/GrassFlow/AI/Skills/grassflow-performance-tuning/SKILL.md
+  uploadId: 1028364

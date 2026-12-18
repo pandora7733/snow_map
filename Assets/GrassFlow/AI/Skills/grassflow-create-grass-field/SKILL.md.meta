@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7d7cd18393aeeb54487fcce5010086f8
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 219758
+  packageName: GrassFlow 2
+  packageVersion: 2.85
+  assetPath: Assets/GrassFlow/AI/Skills/grassflow-create-grass-field/SKILL.md
+  uploadId: 1028364
