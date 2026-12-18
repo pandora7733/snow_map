@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d989502a44b415249a978b14b484bb36
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202484
+  packageName: Amplify Shader Pack
+  packageVersion: 2.3.12
+  assetPath: Assets/AmplifyShaderPack/Samples HDRP 17x.unitypackage
+  uploadId: 1083006
